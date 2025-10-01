@@ -1,0 +1,40 @@
+.heroPage {
+    height: 100vh;
+    background-image: url('https://www.w3schools.com/w3images/architect.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1 {
+        color: aliceblue;
+
+
+        span {
+            // background-color: black;
+            background-color: rgba(12, 12, 12, 0.7);
+            color: aliceblue;
+            padding: 10px;
+            // opacity: 0.3;
+
+        }
+    }
+
+
+}
+
+.main_box{
+    max-width: 95%;
+    margin: 0% auto;
+}
+
+.mm{
+    display: flex;
+    justify-content: space-around;
+}
+
+#about img{
+    filter: grayscale(0.7);
+}

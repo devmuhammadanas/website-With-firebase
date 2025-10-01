@@ -1,0 +1,18 @@
+$primary: #134;
+$primaryLight: #415E72;
+$parpul: #C5B0CD;
+@import '../src/Sass/Style_Bootstrap.scss';
+@import '../src/Pages/Frontend/PageNotFount/PageNoteFound.scss';
+@import '../src/Pages/Frontend/Home/Hero.scss';
+@import '../src/Pages/Frontend/About/TeamPage.scss';
+@import './Auth/AuthStyle.scss';
+@import './Components/ScreenLoader/ScreenLoader.scss';
+#root{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1 0 auto;
+}
